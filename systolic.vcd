@@ -1,0 +1,167 @@
+$date
+	Fri Jul  3 16:23:50 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module systolic_array_tb $end
+$var wire 16 ! r4 [15:0] $end
+$var wire 16 " r3 [15:0] $end
+$var wire 16 # r2 [15:0] $end
+$var wire 16 $ r1 [15:0] $end
+$var reg 8 % a0 [7:0] $end
+$var reg 8 & a1 [7:0] $end
+$var reg 8 ' b0 [7:0] $end
+$var reg 8 ( b1 [7:0] $end
+$var reg 1 ) clk $end
+$var reg 1 * rst $end
+$scope module uut $end
+$var wire 8 + a0 [7:0] $end
+$var wire 8 , a1 [7:0] $end
+$var wire 8 - b0 [7:0] $end
+$var wire 8 . b1 [7:0] $end
+$var wire 1 ) clk $end
+$var wire 1 * rst $end
+$var wire 16 / r4 [15:0] $end
+$var wire 16 0 r3 [15:0] $end
+$var wire 16 1 r2 [15:0] $end
+$var wire 16 2 r1 [15:0] $end
+$scope module PE1 $end
+$var wire 8 3 a [7:0] $end
+$var wire 8 4 b [7:0] $end
+$var wire 1 ) clk $end
+$var wire 1 * rst $end
+$var reg 16 5 result [15:0] $end
+$upscope $end
+$scope module PE2 $end
+$var wire 8 6 a [7:0] $end
+$var wire 8 7 b [7:0] $end
+$var wire 1 ) clk $end
+$var wire 1 * rst $end
+$var reg 16 8 result [15:0] $end
+$upscope $end
+$scope module PE3 $end
+$var wire 8 9 a [7:0] $end
+$var wire 8 : b [7:0] $end
+$var wire 1 ) clk $end
+$var wire 1 * rst $end
+$var reg 16 ; result [15:0] $end
+$upscope $end
+$scope module PE4 $end
+$var wire 8 < a [7:0] $end
+$var wire 8 = b [7:0] $end
+$var wire 1 ) clk $end
+$var wire 1 * rst $end
+$var reg 16 > result [15:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 >
+b0 =
+b0 <
+b0 ;
+b0 :
+b0 9
+b0 8
+b0 7
+b0 6
+b0 5
+b0 4
+b0 3
+b0 2
+b0 1
+b0 0
+b0 /
+b0 .
+b0 -
+b0 ,
+b0 +
+1*
+0)
+b0 (
+b0 '
+b0 &
+b0 %
+b0 $
+b0 #
+b0 "
+b0 !
+$end
+#5000
+1)
+#10000
+0)
+b101 (
+b101 .
+b101 7
+b101 =
+b100 '
+b100 -
+b100 4
+b100 :
+b10 &
+b10 ,
+b10 9
+b10 <
+b11 %
+b11 +
+b11 3
+b11 6
+0*
+#15000
+b1100 $
+b1100 2
+b1100 5
+b1111 #
+b1111 1
+b1111 8
+b1000 "
+b1000 0
+b1000 ;
+b1010 !
+b1010 /
+b1010 >
+1)
+#20000
+0)
+#25000
+b10100 !
+b10100 /
+b10100 >
+b10000 "
+b10000 0
+b10000 ;
+b11110 #
+b11110 1
+b11110 8
+b11000 $
+b11000 2
+b11000 5
+1)
+#30000
+0)
+#35000
+b100100 $
+b100100 2
+b100100 5
+b101101 #
+b101101 1
+b101101 8
+b11000 "
+b11000 0
+b11000 ;
+b11110 !
+b11110 /
+b11110 >
+1)
+#40000
+0)
